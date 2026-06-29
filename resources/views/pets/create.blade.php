@@ -38,13 +38,13 @@ py-2 focus:outline-none focus:ring-2 focus:ring-slate-500">
 
             <div class="flex gap-3 pt-4">
                 <button type="submit" class="bg-green-600 hover:bg-green-700 text-white px-4
-py-2 rounded-lg transition duration-200">
+py-2 rounded-lg transition">
                     Guardar Mascota
                 </button>
                 
                 <a href="{{ route('pets.index') }}"
                     class="bg-gray-500 hover:bg-gray-600 text-white px-4
-py-2 rounded-lg transition duration-200 text-center">
+py-2 rounded-lg transition">
                     Volver
                 </a>
             </div>

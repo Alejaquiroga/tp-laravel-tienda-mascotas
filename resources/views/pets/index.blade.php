@@ -25,13 +25,12 @@ hover:bg-gray-600 text-white px-4 py-2 rounded-lg transition">
 
     <div class="bg-white rounded-xl shadow p-6">
         <div class="flex justify-between items-center mb-6">
-            <h2 class="text-2xl font-bold text-slate-800">
+            <h2 class="text-3xl font-extrabold text-[#5850ec]">
                 Directorio de Mascotas
             </h2>
 
             <a href="{{ route('pets.create') }}"
-                class="bg-green-600 hover:bg-green-700 text-white px-4 py-2
-rounded-lg transition duration-200">
+                class="bg-[#5850ec] hover:bg-[#4f46e5] text-white font-semibold px-5 py-2.5 rounded-xl shadow-md transition-all">
                 Registrar Nueva Mascota
             </a>
         </div>
@@ -46,8 +45,8 @@ mb-4 shadow-sm">
         <div class="bg-white rounded-xl shadow overflow-hidden">
             <table class="w-full border-collapse">
                 <thead>
-                    <tr class="bg-slate-800 text-white">
-                        <th class="px-4 py-3 text-left">ID</th>
+                    <tr class="bg-[#f9fafb] text-gray-500 text-xs font-bold uppercase tracking-wider border-b border-gray-200">
+                        <th class="px-6 py-4 text-left">ID</th>
                         <th class="px-4 py-3 text-left">Nombre</th>
                         <th class="px-4 py-3 text-left">Especie</th>
                         <th class="px-4 py-3 text-left">Edad</th>
